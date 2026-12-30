@@ -5,3 +5,8 @@ Richèl
 codecov
 io
 md
+CI
+GoatCounter
+Zensical
+ID
+GPL
